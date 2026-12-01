@@ -7,7 +7,7 @@ X-WR-CALNAME:Plazos de empleo público
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:82d40da9fe6243dde298@empleo.local
-DTSTAMP:20261130T160231Z
+DTSTAMP:20261201T161201Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Plazo: Convocatoria T. E. Informatica 2026
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7781fbd342d4e6d5324f@empleo.local
-DTSTAMP:20261130T160231Z
+DTSTAMP:20261201T161201Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Plazo: Convocatoria T. E. Informatica 2026
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb1d8a5bf7bacc68ffcc@empleo.local
-DTSTAMP:20261130T160231Z
+DTSTAMP:20261201T161201Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Plazo: Resolución de 11 de noviembre de 2026\, del Instituto Nacio
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20dc267d80fbe456e697@empleo.local
-DTSTAMP:20261130T160231Z
+DTSTAMP:20261201T161201Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Plazo: Técnico-a Superior en Informática (2025)
@@ -92,8 +92,105 @@ DESCRIPTION:Último día: Técnico-a Superior en Informática (2025)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:0b3981b2d97ca6ee4f93@empleo.local
+DTSTAMP:20261201T161201Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Plazo: Resolución 430/38470/2026\, de 19 de noviembre\, de la Subs
+ ecretaría\, por la que se convoca el proceso selectivo para el ingreso\, 
+ por el sistema general de acceso libre\, a la condición de personal estat
+ utario fijo en plazas de las categorías de Técnico/a Titulado Medio en I
+ nformática\, de Técnico/a Titulado Medio Prevención de Riesgos Laborale
+ s Nivel Superior\, de Técnico/a Titulado Medio\, de Trabajador/a Social\,
+  de Cocinero/a\, de Controlador/a de Suministros\, de Técnico/a Especiali
+ sta de Sistemas y Tecnologías de la Información\, de Técnico/a Superior
+  Oficios\, y de Titulado/a Administrativo Administración Sanitaria\, en l
+ a Red Sanitaria Militar.
+DESCRIPTION:Plazo · BOE · Oposiciones y concursos (sección II.B) · http
+ s://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208
+URL:https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208
+CATEGORIES:Empleo público
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Último día: Resolución 430/38470/2026\, de 19 de noviembre\,
+  de la Subsecretaría\, por la que se convoca el proceso selectivo para el
+  ingreso\, por el sistema general de acceso libre\, a la condición de per
+ sonal estatutario fijo en plazas de las categorías de Técnico/a Titulado
+  Medio en Informática\, de Técnico/a Titulado Medio Prevención de Riesg
+ os Laborales Nivel Superior\, de Técnico/a Titulado Medio\, de Trabajador
+ /a Social\, de Cocinero/a\, de Controlador/a de Suministros\, de Técnico/
+ a Especialista de Sistemas y Tecnologías de la Información\, de Técnico
+ /a Superior Oficios\, y de Titulado/a Administrativo Administración Sanit
+ aria\, en la Red Sanitaria Militar.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc7a35c0a8b3a9f0fb1f@empleo.local
+DTSTAMP:20261201T161201Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Plazo: Resolución 430/38471/2026\, de 19 de noviembre\, de la Subs
+ ecretaría\, por la que se convoca el proceso selectivo para ingreso\, por
+  el sistema general de acceso libre\, a la condición de personal estatuta
+ rio fijo en plazas de las categorías de Calefactor/a\, de Carpintero/a\, 
+ de Electricista\, de Fontanero/a\, de Grupo Auxiliar de la Función Admini
+ strativa\, de Pintor/a\, de Técnico/a Auxiliar de Sistemas y Tecnologías
+  de la Información\, de Técnico/a en Alojamiento\, de Telefonista\, de C
+ elador/a\, de Lavandero/a\, de Limpiador/a\, de Peón/a\, de Pinche y de P
+ lanchador/a en la Red Sanitaria Militar.
+DESCRIPTION:Plazo · BOE · Oposiciones y concursos (sección II.B) · http
+ s://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209
+URL:https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209
+CATEGORIES:Empleo público
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Último día: Resolución 430/38471/2026\, de 19 de noviembre\,
+  de la Subsecretaría\, por la que se convoca el proceso selectivo para in
+ greso\, por el sistema general de acceso libre\, a la condición de person
+ al estatutario fijo en plazas de las categorías de Calefactor/a\, de Carp
+ intero/a\, de Electricista\, de Fontanero/a\, de Grupo Auxiliar de la Func
+ ión Administrativa\, de Pintor/a\, de Técnico/a Auxiliar de Sistemas y T
+ ecnologías de la Información\, de Técnico/a en Alojamiento\, de Telefon
+ ista\, de Celador/a\, de Lavandero/a\, de Limpiador/a\, de Peón/a\, de Pi
+ nche y de Planchador/a en la Red Sanitaria Militar.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:849e23d117f1e9430631@empleo.local
+DTSTAMP:20261201T161201Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Plazo: Resolución 430/38472/2026\, de 19 de noviembre\, de la Subs
+ ecretaría\, por la que se convoca el proceso selectivo para ingreso\, por
+  promoción interna\, a la condición de personal estatutario fijo en plaz
+ as de Grupo Auxiliar de la Función Administrativa\, de Técnico/a Auxilia
+ r de Sistemas y Tecnologías de la Información\, de Lavandero/a\, de Limp
+ iador/a\, de Planchador/a\, de Peón/a y de Pinche en la Red Sanitaria Mil
+ itar.
+DESCRIPTION:Plazo · BOE · Oposiciones y concursos (sección II.B) · http
+ s://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210
+URL:https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210
+CATEGORIES:Empleo público
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Último día: Resolución 430/38472/2026\, de 19 de noviembre\,
+  de la Subsecretaría\, por la que se convoca el proceso selectivo para in
+ greso\, por promoción interna\, a la condición de personal estatutario f
+ ijo en plazas de Grupo Auxiliar de la Función Administrativa\, de Técnic
+ o/a Auxiliar de Sistemas y Tecnologías de la Información\, de Lavandero/
+ a\, de Limpiador/a\, de Planchador/a\, de Peón/a y de Pinche en la Red Sa
+ nitaria Militar.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a4b2e413138fa680dbcf@empleo.local
-DTSTAMP:20261130T160231Z
+DTSTAMP:20261201T161201Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Plazo: Técnico-a de Soporte Informático (2025)
