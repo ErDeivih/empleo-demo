@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-03T09:30:01",
-  "ultima_pasada": "2026-12-03T09:12:12",
+  "generado": "2026-12-03T17:02:35",
+  "ultima_pasada": "2026-12-03T17:02:35",
   "fuentes_ok": [
     "Junta de CyL · Convocatorias",
     "Junta de CyL · Empleo Temporal y bolsas",
@@ -573,11 +573,11 @@
     },
     {
       "id": "ce1180d9e0adfa22edf6719e2cf112acf69ff2cd",
-      "titulo": "Ingenieros de Telecomunicaciones (2024/25) — Aprobados 1º ejercicio y convocatoria 2º",
+      "titulo": "Ingenieros de Telecomunicaciones (2024/25) — Nota informativa",
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285642679198/Empleo",
       "fuente": "Junta de CyL · Convocatorias",
-      "plazo": "2026-10-26",
-      "estado_plazo": "caducado",
+      "plazo": null,
+      "estado_plazo": "sin_fecha",
       "grupo": null,
       "comprobado": "2026-12-03"
     },
